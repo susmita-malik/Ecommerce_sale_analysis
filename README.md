@@ -75,6 +75,10 @@ Amazon-Sales-Analytics/
 ├── Dashboard-Screenshots/
 └── README.md
 ```
+## Dataset
+The raw file is not included because of its size.
+
+Source: [E-Commerce Sales Dataset on Kaggle](https://www.kaggle.com/datasets/thedevastator/unlock-profits-with-e-commerce-sales-data)
 
 ## 👩‍💻 About Me
 
