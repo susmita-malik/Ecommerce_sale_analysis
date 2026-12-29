@@ -1,42 +1,45 @@
-# 🛒 Ecommerce_sale_analysis
- 
+# 🛒 Amazon E-Commerce Sales Analysis
+
 ## 📌 Project Overview
-
-This project focuses on analyzing Amazon sales data to understand sales performance, product trends, customer purchasing patterns, and delivery operations.
-
-The objective is to transform raw e-commerce sales data into meaningful business insights using Excel, SQL Server, and Power BI.
+This project analyzes 2022 Amazon sales data to understand sales performance, product trends, cancellations and delivery operations. Raw data is turned into business insights using **Excel, SQL Server and Power BI**.
 
 ## 🛠️ Tools & Technologies
+- **Microsoft Excel (Power Query):** Data cleaning and transformation
+- **SQL Server (SSMS):** Data querying and business analysis
+- **Power BI:** Interactive dashboards and data visualization
 
-- **Microsoft Excel (Power Query):** Data cleaning and transformation.
-- **SQL Server (SSMS):** Data querying and business analysis.
-- **Power BI:** Interactive dashboards and data visualization.
+## 📊 Dashboard
+
+### Sales Overview
+![Sales Overview](images/01_sales_overview.png)
+
+### Product Insights
+![Product Insights](images/02_product_insights.png)
+
+### Operations & Delivery
+![Operations and Delivery](images/03_operations_delivery.png)
+
+[⬇️ Download the Power BI file](PowerBI/03_amazon_sales_dashboard.pbix)
 
 ## 📂 Project Workflow
 
-### 1. Data Cleaning – Excel
-- Imported and explored raw Amazon sales data.
-- Handled missing and inconsistent values.
-- Cleaned and transformed data using Power Query.
-- Prepared the dataset for further analysis.
+**1. Data Cleaning (Excel)**
+- Imported and explored raw Amazon sales data
+- Handled missing and inconsistent values
+- Cleaned and transformed data using Power Query
 
-### 2. Data Analysis – SQL Server
-- Calculated total sales and quantity.
-- Identified top-performing categories and products.
-- Analyzed monthly sales trends.
-- Examined shipping and fulfilment performance.
-- Compared B2B and non-B2B sales.
-- Analyzed promotional and non-promotional sales.
+**2. Data Analysis (SQL Server)**
+- Calculated total sales and quantity
+- Identified top-performing categories and products
+- Analyzed monthly sales trends
+- Examined shipping and fulfilment performance
+- Compared B2B and non-B2B orders
+- Analyzed promotional and non-promotional orders
 
-### 3. Data Visualization – Power BI
+**3. Data Visualization (Power BI)**
+- Built a three-page interactive dashboard
 
-Developed a three-page interactive dashboard:
-
-- **Page 1: Sales Overview**
-- **Page 2: Product Insights**
-- **Page 3: Operations & Delivery Performance**
-
-## Key Business Questions
+## ❓ Key Business Questions
 
 **1. Which categories drive revenue?**
 Set (₹35M) and Kurta (₹19M) contribute about 77% of ₹70.29M net sales.
@@ -56,37 +59,48 @@ Amazon, with 72% of net sales.
 **6. Which styles and sizes are most in demand?**
 JNE3797 is the top style by net sales. M and L lead with about 20K units each.
 
-## 💡 Key Learnings
+## ✅ Recommendations
+- Investigate why merchant orders are cancelled more often
+- Check stock, promotions and demand behind the sales decline
+- Keep Set and Kurta stocked in popular sizes
 
-- Practical experience in data cleaning and transformation.
-- Improved SQL querying and analytical skills.
-- Experience developing interactive Power BI dashboards.
-- Ability to translate business questions into data-driven insights.
+> **Note:** Net sales exclude cancelled and returned orders. Order and quantity counts include all orders.
+
+## 💡 Key Learnings
+- Practical experience in data cleaning and transformation
+- Improved SQL querying, including CTEs and window functions
+- Experience developing interactive Power BI dashboards
+- Ability to turn business questions into data-driven insights
 
 ## 📁 Repository Structure
-
-```text
-Amazon-Sales-Analytics/
-│
+```
 ├── Dataset/
 ├── Excel/
 ├── SQL/
+│   ├── 01_business_performance_fundamentals.sql
+│   ├── 02_product_and_customer_demand_analysis.sql
+│   ├── 03_shipping_and_operations_analysis.sql
+│   ├── 04_advanced_sales_analysis.sql
+│   └── 05_business_insights_and_risk_analysis.sql
 ├── PowerBI/
-├── Dashboard-Screenshots/
+├── images/
 └── README.md
 ```
-## Dataset
-The raw file is not included because of its size.
 
+## 🗂️ Dataset
+The raw file is not included because of its size.
 Source: [E-Commerce Sales Dataset on Kaggle](https://www.kaggle.com/datasets/thedevastator/unlock-profits-with-e-commerce-sales-data)
 
 ## 👩‍💻 About Me
-
 **Susmita Malik**
-- LinkedIn: [Susmita Malik](https://www.linkedin.com/in/susmita-malik-9206322a1/)
+Aspiring Data Analyst | Excel | SQL | Power BI | Python (learning)
 
-Aspiring Data Analyst | Excel | SQL | Power BI | Python
+I enjoy working with data, solving business problems and turning raw data into meaningful insights.
 
-I enjoy working with data, solving business problems, and transforming raw data into meaningful insights.
+🔗 [LinkedIn](https://www.linkedin.com/in/susmita-malik-9206322a1/)
+
+
+
+
 
 
