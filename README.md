@@ -11,15 +11,15 @@ This project analyzes 2022 Amazon sales data to understand sales performance, pr
 ## 📊 Dashboard
 
 ### Sales Overview
-![Sales Overview](images/01_sales_overview.png)
+![Sales Overview](images/Amazon_sales%20overview_dashboard.png)
 
 ### Product Insights
-![Product Insights](images/02_product_insights.png)
+![Product Insights](images/Amazon_product_insights_dashboard.png)
 
 ### Operations & Delivery
-![Operations and Delivery](images/03_operations_delivery.png)
+![Operations and Delivery](images/Amazon_operations%20%26%20delivery_dashboard.png)
 
-[⬇️ Download the Power BI file](PowerBI/03_amazon_sales_dashboard.pbix)
+[⬇️ Download the Power BI file](powerbi/Amazonsales_dashboard.pbix)
 
 ## 📂 Project Workflow
 
@@ -74,21 +74,21 @@ JNE3797 is the top style by net sales. M and L lead with about 20K units each.
 
 ## 📁 Repository Structure
 ```
-├── Dataset/
-├── Excel/
-├── SQL/
+├── data/
+├── excel/
+├── sql/
 │   ├── 01_business_performance_fundamentals.sql
 │   ├── 02_product_and_customer_demand_analysis.sql
 │   ├── 03_shipping_and_operations_analysis.sql
 │   ├── 04_advanced_sales_analysis.sql
 │   └── 05_business_insights_and_risk_analysis.sql
-├── PowerBI/
+├── powerbi/
 ├── images/
 └── README.md
 ```
 
 ## 🗂️ Dataset
-The raw file is not included because of its size.
+The full raw file is not included because of its size. A small raw sample and the cleaned data are in the `data` folder.
 Source: [E-Commerce Sales Dataset on Kaggle](https://www.kaggle.com/datasets/thedevastator/unlock-profits-with-e-commerce-sales-data)
 
 ## 👩‍💻 About Me
