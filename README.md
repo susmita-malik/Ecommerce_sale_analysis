@@ -106,6 +106,7 @@ Detailed documentation of each stage of this project is available below:
 | Power BI | [Dashboard Insights](https://github.com/susmita-malik/Ecommerce_sale_analysis/blob/main/powerbi/Dashboards_insights.md) | Dashboard analysis, key business insights, metrics and recommendations. |
 ## 🗂️ Dataset
 The full raw file is not included because of its size. A small raw sample and the cleaned data are in the `data` folder.
+
 Source: [E-Commerce Sales Dataset on Kaggle](https://www.kaggle.com/datasets/thedevastator/unlock-profits-with-e-commerce-sales-data)
 
 
