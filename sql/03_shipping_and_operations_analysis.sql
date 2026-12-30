@@ -61,34 +61,7 @@ FROM dbo.[Amazon Sales]
 GROUP BY ship_service_level
 ORDER BY Confirmed_Delivery_Rate DESC;
 
---Which shipping service level has the highest confirmed delivery rate?
---Note: Only 'Shipped - Delivered to Buyer' is counted as delivered.
-
-SELECT
-    ship_service_level AS Shipping_Service_Level,
-    COUNT(DISTINCT Order_ID) AS Total_Orders,
-
-    COUNT(DISTINCT CASE
-        WHEN Status = 'Shipped - Delivered to Buyer'
-        THEN Order_ID
-    END) AS Delivered_Orders,
-
-    CAST(
-        COUNT(DISTINCT CASE
-            WHEN Status = 'Shipped - Delivered to Buyer'
-            THEN Order_ID
-        END) * 100.0
-        / NULLIF(COUNT(DISTINCT Order_ID), 0)
-        AS DECIMAL(10,2)
-    ) AS Successful_Delivery_Rate
-
-FROM dbo.[Amazon Sales]
-
-GROUP BY ship_service_level
-
-ORDER BY Successful_Delivery_Rate DESC;
-
---which shiiping service level has the highest avg sales amount?
+--which shipping service level has the highest avg sales amount?
 
 SELECT TOP 1
 ship_service_level,
@@ -106,7 +79,7 @@ ORDER BY AVG(Amount) DESC
  FROM dbo.[Amazon Sales]
  WHERE Status NOT IN ('Cancelled', 'Shipped - Returned to Seller', 'Shipped - Returning to Seller')
  GROUP BY Fulfilment
- ORDER BY COUNT(Order_ID) DESC
+ ORDER BY order_volume DESC;
 
  --Which cities have the highest cancellation rates? (minimum 100 orders)
   
