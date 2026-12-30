@@ -74,18 +74,26 @@ JNE3797 is the top style by net sales. M and L lead with about 20K units each.
 
 ## 📁 Repository Structure
 ```
+
 ├── data/
 ├── excel/
+│   ├── Amazon _sales_clean_powerquery.xlsx
+│   └── Data_cleaning.md
 ├── sql/
 │   ├── 01_business_performance_fundamentals.sql
 │   ├── 02_product_and_customer_demand_analysis.sql
 │   ├── 03_shipping_and_operations_analysis.sql
 │   ├── 04_advanced_sales_analysis.sql
-│   └── 05_business_insights_and_risk_analysis.sql
+│   ├── 05_business_insights_and_risk_analysis.sql
+│   └── sql_analysis.md
 ├── powerbi/
+│   ├── Amazonsales_dashboard.pbix
+│   └── Dashboards_insights.md
 ├── images/
 └── README.md
+
 ```
+
 
 ## 📚 Project Documentation
 
