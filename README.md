@@ -93,9 +93,9 @@ Detailed documentation of each stage of this project is available below:
 
 | Section | Documentation | Description |
 |---|---|---|
-| Excel | [Data Cleaning & Preparation](./excel/Data_Cleaning.md) | Data cleaning, missing value handling and data preparation using Power Query. |
-| SQL | [SQL Analysis](./sql/SQL_Analysis.md) | Five levels of SQL analysis, business queries and advanced SQL techniques. |
-| Power BI | [Dashboard Insights](./powerbi/Dashboard_Insights.md) | Dashboard analysis, key business insights, metrics and recommendations. |
+| Excel | [Data Cleaning & Preparation](https://github.com/susmita-malik/Ecommerce_sale_analysis/blob/main/excel/Data_cleaning.md) | Data cleaning, missing value handling and data preparation using Power Query. |
+| SQL | [SQL Analysis](https://github.com/susmita-malik/Ecommerce_sale_analysis/blob/main/sql/sql_analysis.md) | Five levels of SQL analysis, business queries and advanced SQL techniques. |
+| Power BI | [Dashboard Insights](https://github.com/susmita-malik/Ecommerce_sale_analysis/blob/main/powerbi/Dashboards_insights.md) | Dashboard analysis, key business insights, metrics and recommendations. |
 ## 🗂️ Dataset
 The full raw file is not included because of its size. A small raw sample and the cleaned data are in the `data` folder.
 Source: [E-Commerce Sales Dataset on Kaggle](https://www.kaggle.com/datasets/thedevastator/unlock-profits-with-e-commerce-sales-data)
