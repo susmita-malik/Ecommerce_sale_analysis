@@ -29,7 +29,7 @@ ORDER BY SUM(Amount) DESC
 
 --Which product styles have high quantities sold but low average sales amounts?
 
-WITH STYLE_ANALYSIS AS (
+;WITH STYLE_ANALYSIS AS (
     SELECT
         Style,
         SUM(Qty) AS Total_Quantity,
@@ -137,12 +137,12 @@ SELECT
     COUNT(DISTINCT Order_ID) AS Total_Orders,
 
     COUNT(DISTINCT CASE
-        WHEN Status = 'Returned to Seller'
+        WHEN Status = 'Shipped - Returned to Seller'
         THEN Order_ID
     END) AS Returned_Orders,
 
     COUNT(DISTINCT CASE
-        WHEN Status = 'Returned to Seller'
+        WHEN Status = 'Shipped - Returned to Seller'
         THEN Order_ID
     END) * 100.0
     / NULLIF(COUNT(DISTINCT Order_ID), 0) AS Return_Rate
