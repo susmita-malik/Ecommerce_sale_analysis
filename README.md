@@ -11,13 +11,13 @@ This project analyzes 2022 Amazon sales data to understand sales performance, pr
 ## 📊 Dashboard
 
 ### Sales Overview
-![Sales Overview](images/Amazon_sales%20overview_dashboard.png)
+![Sales Overview](images/02_Amazon_sales%20overview_dashboard.png)
 
 ### Product Insights
-![Product Insights](images/Amazon_product_insights_dashboard.png)
+![Product Insights](images/03_Amazon_product_insights_dashboard.png)
 
 ### Operations & Delivery
-![Operations and Delivery](images/Amazon_operations%20%26%20delivery_dashboard.png)
+![Operations and Delivery](images/04_Amazon_operations%20%26%20delivery_dashboard.png)
 
 [⬇️ Download the Power BI file](powerbi/Amazonsales_dashboard.pbix)
 
@@ -97,6 +97,7 @@ Aspiring Data Analyst | Excel | SQL | Power BI | Python (learning)
 
 I enjoy working with data, solving business problems and turning raw data into meaningful insights.
 
+📧 [susmitamalikp@gmail.com](mailto:susmitamalikp@gmail.com)  
 🔗 [LinkedIn](https://www.linkedin.com/in/susmita-malik-9206322a1/)
 
 
