@@ -19,12 +19,20 @@ Quantity counts include all orders.
 =============================================================
 */
 
---Which are the top 3 categories by sales in each month?
-
-SELECT TOP 3
-Category,
-DENSE_RANK() OVER(PARTITION BY EOMONTH(Date) ORDER BY Amount DESC) AS SALES
-FROM dbo.[Amazon Sales];
+--Which are the top 3 categories by net sales in each month?
+;WITH MONTHLY AS (
+    SELECT EOMONTH([Date]) AS Sales_Month, Category, SUM(Amount) AS Net_Sales
+    FROM dbo.[Amazon Sales]
+    WHERE Status NOT IN ('Cancelled', 'Shipped - Returned to Seller', 'Shipped - Returning to Seller')
+    GROUP BY EOMONTH([Date]), Category
+),
+RANKED AS (
+    SELECT *, DENSE_RANK() OVER (PARTITION BY Sales_Month ORDER BY Net_Sales DESC) AS Sales_Rank
+    FROM MONTHLY
+)
+SELECT * FROM RANKED
+WHERE Sales_Rank <= 3
+ORDER BY Sales_Month, Sales_Rank;
 
 --Which states contribute to 80% of total net sales?
 
