@@ -71,13 +71,12 @@ WHERE Status NOT IN ('Cancelled', 'Shipped - Returned to Seller', 'Shipped - Ret
 GROUP BY ship_service_level
 ORDER BY AVG(Amount) DESC
 
---Which fullfillment method handles the highest order volume
+--Which fulfillment method handles the highest order volume
   
  SELECT TOP 1
  Fulfilment,
  COUNT( DISTINCT Order_ID) AS order_volume
  FROM dbo.[Amazon Sales]
- WHERE Status NOT IN ('Cancelled', 'Shipped - Returned to Seller', 'Shipped - Returning to Seller')
  GROUP BY Fulfilment
  ORDER BY order_volume DESC;
 
