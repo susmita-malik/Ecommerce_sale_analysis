@@ -79,7 +79,7 @@ COUNT(DISTINCT Order_id) AS frquently_orderditem
 FROM dbo.[Amazon Sales]
 WHERE Status NOT IN ('Cancelled', 'Shipped - Returned to Seller', 'Shipped - Returning to Seller')
 GROUP BY Size
-ORDER BY COUNT(Order_id) DESC
+ORDER BY COUNT(DISTINCT Order_id) DESC
 
 --What is the average sales amount for each product category?
 SELECT
